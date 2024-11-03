@@ -4,6 +4,8 @@ import logging
 import os
 import traceback
 
+import utils.transport
+import utils.session
 # Configure logging
 log_file_path = 'Y:/AI_Internship_Task_Wasserstoff/logs/process.log'
 os.makedirs(os.path.dirname(log_file_path), exist_ok=True)  # Create directory if it doesn't exist
